@@ -1,0 +1,14 @@
+name: emlak-tahmin-env  # Sanal ortamın adı
+channels:
+  - defaults
+dependencies:
+  # Python Sürümü (Hocanızın sisteminde tutarlılık için önemlidir!)
+  - python=3.10.12 # Colab'ın şu anki varsayılan versiyonu veya kullandığınız versiyonu girin
+  
+  # Temel Veri Bilimi ve Web Uygulama Kütüphaneleri
+  - pip
+  - pandas
+  - numpy
+  - scikit-learn
+  - joblib
+  - streamlit
